@@ -23,7 +23,7 @@
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/prasadtambekar43-oss/Findit
    ```
 
 2. Open the project folder:
