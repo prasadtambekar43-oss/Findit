@@ -49,7 +49,6 @@ Find-It/
 ├── style.css
 ├── script.js
 └── README.md
-```
 
 ## Future Improvements
 
@@ -58,6 +57,7 @@ Find-It/
 - Database integration.
 - Improved search results.
 - Mobile application support.
+
 <img width="1857" height="911" alt="image" src="https://github.com/user-attachments/assets/42129590-bbff-42d6-a8dc-9757545d2c6e" />
 
 <img width="1868" height="866" alt="Screenshot 2026-12-22 135831" src="https://github.com/user-attachments/assets/1d2f4ccf-a80b-4a6e-8c20-c587a847a343" />
@@ -65,7 +65,7 @@ Find-It/
 
 ## Author
 
-Developed by **[Prasad Tambekar]**.
+Developed by Prasad Tambekar
 
 ## License
 
