@@ -65,8 +65,7 @@ Find-It/
 
 ## Author
 
-Developed by Prasad Tambekar
+Developed by, Prasad Tambekar
 
-## License
-
+# License
 This project is created for educational and development purposes.
